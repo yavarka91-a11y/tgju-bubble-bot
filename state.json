@@ -1,22 +1,22 @@
 {
   "bubble_state": "negative",
-  "usdt_bubble_state": "positive",
+  "usdt_bubble_state": "negative",
   "last_raw": {
-    "usd_raw": "2980050",
-    "aed_raw": "812310",
-    "usdt_raw": "2984900"
+    "usd_raw": "2987000",
+    "aed_raw": "814220",
+    "usdt_raw": "2983500"
   },
-  "updated_at": "1405/09/07 13:17:03",
+  "updated_at": "1405/09/07 21:04:59",
   "portfolio": {
     "initial_cash_irr": 1000000000.0,
-    "cash_irr": 1493132687.9235117,
-    "usdt_qty": 0.0,
-    "position_open": false,
-    "entry_price": null,
-    "entry_value_irr": null,
-    "trade_count": 82,
+    "cash_irr": 1.564621925354004e-07,
+    "usdt_qty": 498.71793215901596,
+    "position_open": true,
+    "entry_price": 2983500.0,
+    "entry_value_irr": 1487924950.596424,
+    "trade_count": 83,
     "realized_pnl_irr": 647886555.8877105,
-    "last_action": "SELL",
-    "last_action_time": "1405/08/26 08:23:42"
+    "last_action": "BUY",
+    "last_action_time": "1405/09/07 21:04:59"
   }
 }
