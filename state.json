@@ -2,11 +2,11 @@
   "bubble_state": "negative",
   "usdt_bubble_state": "positive",
   "last_raw": {
-    "usd_raw": "2875000",
-    "aed_raw": "789610",
+    "usd_raw": "2885000",
+    "aed_raw": "793630",
     "usdt_raw": "2912300"
   },
-  "updated_at": "1405/09/29 02:21:36",
+  "updated_at": "1405/09/29 08:39:02",
   "portfolio": {
     "initial_cash_irr": 1000000000.0,
     "cash_irr": 1.564621925354004e-07,
